@@ -1,3 +1,3 @@
 # superstore
-My Power BI project to Analyse the superstore Dataset
-![dashboard ]superstore 2026-12-07 143034.png
+Superstore Power BI Dashboard - This Power BI project analyses the Superstore dataset to track sales, profit, customers, and product performance using interactive visualisations.
+ ![This is my dashboard](superstore.png)
